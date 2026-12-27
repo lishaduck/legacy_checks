@@ -1,10 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:best-practices"],
+  "extends": ["config:best-practices", ":automergeMinor"],
   "assigneesFromCodeOwners": true,
   "labels": ["dependencies"],
   "rangeStrategy": "bump",
   "prHourlyLimit": 0,
+  "automergeStrategy": "squash",
   "customManagers": [
     {
       "customType": "regex",
@@ -24,6 +25,17 @@
       "groupName": "melos",
       "matchDatasources": ["dart"],
       "matchPackageNames": ["melos"]
+    },
+    {
+      "description": "SDK updates affect the published packages' constraints and need coordinated dependency upgrades",
+      "matchDatasources": ["dart-version", "flutter-version"],
+      "automerge": false
+    },
+    {
+      "description": "Minor updates of checks are breaking until 1.0, and its types are in our public API",
+      "matchDatasources": ["dart"],
+      "matchPackageNames": ["checks"],
+      "automerge": false
     }
   ]
 }
