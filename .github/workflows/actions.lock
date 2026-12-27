@@ -7,7 +7,7 @@ workflows:
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'bluefireteam/melos-action@v3.11.1'
-        - 'codecov/codecov-action@v7.1.1'
+        - 'codecov/codecov-action@v7.2.0'
         - 'crate-ci/typos@v1.53.0'
         - 'davidanson/markdownlint-cli2-action@v25.1.0'
         - 'lycheeverse/lychee-action@v2.9.0'
@@ -51,9 +51,9 @@ dependencies:
             - 'dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b'
             - 'peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1'
             - 'softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5'
-    'codecov/codecov-action@v7.1.1':
-        ref: 'v7.1.1'
-        commit: 'sha1-303a32d7a59b442fa8d48b6a1cc6825c09c847a5'
+    'codecov/codecov-action@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-84b928902c8a96b3233d9019a0c1384c2a593d32'
         owner_id: 8226205
         repo_id: 200299178
         uses:
