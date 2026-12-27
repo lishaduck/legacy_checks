@@ -11,7 +11,16 @@ if ! dpkg -s zip libglu1-mesa >/dev/null 2>&1; then
 fi
 [[ -x "$HOME/.local/bin/mise" ]] || curl -fsSL https://mise.run | sh
 eval "$("$HOME/.local/bin/mise" activate --shims bash)"
-mise use --global "flutter@$(sed -n 's/^  flutter: "\([^"]*\)"$/\1/p' pubspec.yaml)"
+flutter_version="$(sed -n 's/^  flutter: "\([^"]*\)"$/\1/p' pubspec.yaml)"
+# The release archive mise downloads is 1.6 GB and takes minutes to verify and
+# unpack. A shallow clone fetches only the artifacts this workspace needs.
+if ! mise where "flutter@$flutter_version" >/dev/null 2>&1; then
+  flutter_root="$HOME/.local/share/flutter/$flutter_version"
+  [[ -d "$flutter_root" ]] || git -c advice.detachedHead=false clone --quiet --depth 1 \
+    --branch "$flutter_version" https://github.com/flutter/flutter.git "$flutter_root"
+  mise link "flutter@$flutter_version" "$flutter_root"
+fi
+mise use --global "flutter@$flutter_version"
 profile='eval "$("$HOME/.local/bin/mise" activate --shims bash)"; export PATH="$HOME/.pub-cache/bin:$PATH"'
 grep -Fxq "$profile" "$HOME/.bash_profile" 2>/dev/null || printf '\n%s\n' "$profile" >> "$HOME/.bash_profile"
 export PATH="$HOME/.pub-cache/bin:$PATH"
