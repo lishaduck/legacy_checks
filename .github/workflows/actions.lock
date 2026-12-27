@@ -8,7 +8,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'bluefireteam/melos-action@v3.11.1'
         - 'codecov/codecov-action@v7.1.1'
-        - 'crate-ci/typos@v1.52.1'
+        - 'crate-ci/typos@v1.53.0'
         - 'davidanson/markdownlint-cli2-action@v25.1.0'
         - 'lycheeverse/lychee-action@v2.9.0'
         - 'subosito/flutter-action@v2.23.0'
@@ -58,9 +58,9 @@ dependencies:
         repo_id: 200299178
         uses:
             - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
-    'crate-ci/typos@v1.52.1':
-        ref: 'v1.52.1'
-        commit: 'sha1-2611abd15acb0c2e317fb9e45855aabb8b35a414'
+    'crate-ci/typos@v1.53.0':
+        ref: 'v1.53.0'
+        commit: 'sha1-530a344fe896d73d3051f14d9985d10463c95fba'
         owner_id: 36412122
         repo_id: 181782286
     'dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b':
