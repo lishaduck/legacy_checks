@@ -4,8 +4,8 @@ repository: https://github.com/lishaduck/legacy_checks
 publish_to: none
 
 environment:
-  sdk: ">=3.13.0 <4.0.0"
-  flutter: "3.47.7"
+  sdk: ">=3.14.0 <4.0.0"
+  flutter: "3.50.4"
 
 workspace:
   - packages/_analysis_options
@@ -19,7 +19,7 @@ melos:
   command:
     bootstrap:
       environment:
-        sdk: "^3.13.0"
+        sdk: "^3.14.0"
 
     version:
       changelogFormat:

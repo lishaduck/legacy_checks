@@ -1,5 +1,6 @@
 /// Wrap the `flutter_test` package to provide a modern, type-safe API for testing Flutter widgets.
 ///
+/// @docImport 'package:flutter/material.dart' show Card;
 /// @docImport 'package:flutter_test/flutter_test.dart';
 library;
 
@@ -22,7 +23,6 @@ import 'package:flutter/foundation.dart'
         describeIdentity,
         precisionErrorTolerance,
         shortHash;
-import 'package:flutter/material.dart' show Card;
 import 'package:flutter/painting.dart'
     show BorderRadius, BoxShape, ColorSwatch, ShapeBorder, TextScaler;
 import 'package:flutter/rendering.dart'
