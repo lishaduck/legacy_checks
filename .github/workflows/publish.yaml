@@ -43,7 +43,7 @@ jobs:
       - name: 📦 Install dependencies
         uses: bluefireteam/melos-action@v3.11.1
         with:
-          melos-version: 7.8.2
+          melos-version: 8.11.1
           dart-version: none
           enforce-lockfile: true
           publish: true
