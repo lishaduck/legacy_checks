@@ -40,7 +40,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@v2.23.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -70,7 +70,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@v2.23.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -107,7 +107,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@v2.23.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -133,7 +133,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@v2.23.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -163,7 +163,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@v2.23.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
