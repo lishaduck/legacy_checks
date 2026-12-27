@@ -36,7 +36,7 @@ void main() {
   });
 
   test('legacyMatcherAsync', () async {
-    await check(Future.value(42))
+    await check(Future.syncValue(42))
         .legacyMatcherAsync(matcher.completion(42) as AsyncMatcher);
   });
 
@@ -74,7 +74,7 @@ void main() {
 }
 
 class _Equals42 extends Matcher {
-  const _Equals42();
+  const new();
 
   @override
   bool matches(Object? item, Map<Object?, Object?> matchState) {
@@ -98,14 +98,14 @@ class _Equals42 extends Matcher {
 }
 
 class _AsyncResult extends AsyncMatcher {
-  _AsyncResult(this.result, {required this.deferred});
+  new(this.result, {required this.deferred});
 
   final String? result;
   final bool deferred;
 
   @override
   dynamic matchAsync(Object? item) =>
-      deferred ? Future<String?>.value(result) : result;
+      deferred ? Future<String?>.syncValue(result) : result;
 
   @override
   Description describe(Description description) =>

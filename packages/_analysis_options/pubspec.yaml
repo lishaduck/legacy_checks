@@ -9,8 +9,8 @@ repository: https://github.com/lishaduck/legacy_checks.git
 publish_to: none
 
 environment:
-  sdk: ^3.13.0
+  sdk: ^3.14.0
 resolution: workspace
 
 dependencies:
-  very_good_analysis: ^7.0.0
+  very_good_analysis: ^11.1.0
