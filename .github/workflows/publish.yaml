@@ -41,7 +41,7 @@ jobs:
       - name: 🌐 Disable analytics
         run: flutter --disable-analytics
       - name: 📦 Install dependencies
-        uses: bluefireteam/melos-action@v3.10.0
+        uses: bluefireteam/melos-action@v3.11.1
         with:
           melos-version: 7.8.2
           dart-version: none
