@@ -7,6 +7,8 @@ environment:
   sdk: ">=3.14.0 <4.0.0"
   flutter: "3.50.4"
 
+# Renovate updates pubspec.lock with `flutter pub`, which this workspace needs,
+# only if this file contains the text "sdk: flutter". Otherwise it uses `dart pub`.
 workspace:
   - packages/_analysis_options
   - packages/flutter_checks
