@@ -27,8 +27,13 @@
       "matchPackageNames": ["melos"]
     },
     {
-      "description": "SDK updates affect the published packages' constraints and need coordinated dependency upgrades",
-      "matchDatasources": ["dart-version", "flutter-version"],
+      "description": "The Dart minimum follows the Dart minor bundled with Flutter, and Renovate would replace the SDK range with an exact version",
+      "matchDatasources": ["dart-version"],
+      "enabled": false
+    },
+    {
+      "description": "Flutter SDK updates affect the published packages' constraints and need coordinated dependency upgrades",
+      "matchDatasources": ["flutter-version"],
       "automerge": false
     },
     {
